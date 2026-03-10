@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Light Switch</title>
+</head>
+<body>
+    <style>
+    body{
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+    
+
+
+        }
+        body.off{
+            background-color:#e9d8d8;
+        }
+        body.on{
+            background-color:#ffffe0;
+        }
+        .ight-bulb{
+            width:25%;
+            transition:filter 0.5s,transform 0.3s,opacity 0.5s;
+        }
+        .light-bulb.on{
+            filter:drop-shadow(00 40px #ffffa0);
+            transform:scale(1.05);
+        
+        }
+        .button{
+            margin-top:20px;
+            padding:12px 25px;
+            font-size:20px;
+            cursor:pointer;
+            border:none;
+            border-radius:8px;
+            background-color:#444;
+            color:white;
+            transition:background-color 0.3s,transform 0.2s;
+
+        }
+        .button:hover{
+            background-color:#666;
+            transform:scale(1.05);
+        }
+    </style>
+    </head>
+    <body id="body" class="off">
+<img src="https://tse4.mm.bing.net/th/id/OIP.dTmDdvOWEO-0s7t0Z3Yr4gAAAA?cb=ucfimg2ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3" class="light-bulb" id="bulbimage"></image>
+<button class="button" id="togglebutton" onclick="togglelight()" >Turn On</button>  
+<script>
+    let isOn=false;
+    const offimage="https://cdn.pixabay.com/photo/2016/12/01/13/13/lightbulb-1875255_1280.jpg";
+    const onimage="https://cdn1.vectorstock.com/i/1000x1000/05/10/3d-realistic-turning-on-light-bulb-icon-vector-28050510.jpg";
+    function togglelight(){
+        isOn=!isOn;
+
+     document.getElementById("body").className=isOn?"On":"off";
+    const  bulbimage=document.getElementById("bulbimage")
+bulbimage.src=isOn?onimage:offimage;
+bulbimage.classlisyt.toggle("on",isOn);
+//change button text
+document.getElementById("togglebutton").innertext=isOn?"Turn Off":"Turn On";
+   }
+</script>
+</body>
+</html>
