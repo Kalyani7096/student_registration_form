@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .lightbulb{
+            width:20%
+            
+        }
+       .b{
+        font-size:20px;
+        cursor:pointer;
+
+        }
+    </style>
+</head>
+<body id="body" class="off">
+    <img src="https://tse4.mm.bing.net/th/id/OIP.dTmDdvOWEO-0s7t0Z3Yr4gAAAA?cb=ucfimg2ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3" class="light bulb" id="bulbimage">
+</img>
+     <button class="b" id="tb" onclick="t()">Turn On</button>
+    <script>
+        let ison=false;
+        const offimage="https://tse4.mm.bing.net/th/id/OIP.dTmDdvOWEO-0s7t0Z3Yr4gAAAA?cb=ucfimg2ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3"
+        const onimage="https://tse1.mm.bing.net/th/id/OIP.Zv0gV9IKAJCWpxatm-Mi_QHaM6?cb=ucfimg2ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3"
+        function t(){
+            ison=!ison;
+            document.getElementById('body').className=ison? 'on':'off'
+            const bulbimage=document.getElementById("bulbimage");
+            bulbimage.src=ison?onimage:offimage;
+            document.getElementById("tb").innerText=ison? "Turn Off":"Turn On"
+        }
+    </script>
+</body>
+</html>
